@@ -1,0 +1,12 @@
+# Release assets are uploaded to GitHub Releases, not committed to Git history.
+release-assets/
+
+# Common operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*~
